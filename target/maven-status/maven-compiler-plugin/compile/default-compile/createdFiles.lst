@@ -1,0 +1,11 @@
+com\hms\repository\dao\UserRepository.class
+com\hms\repository\dao\RoomRepository.class
+com\hms\controller\AppController.class
+com\hms\repository\dmo\Room.class
+com\hms\config\security\WebSecurityConfig.class
+com\hms\service\CustomUserDetailsService.class
+com\hms\PasswordEncoder.class
+com\hms\Constants.class
+com\hms\service\CustomUserDetails.class
+com\hms\repository\dmo\User.class
+com\hms\HostelManagementSystemApplication.class
